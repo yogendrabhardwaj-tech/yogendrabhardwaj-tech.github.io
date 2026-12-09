@@ -55,7 +55,7 @@ const icons: Record<string, string> = {
       </div>
       <div class="container hero-inner">
         <a class="hero-avatar" href="#about" aria-label={`About ${site.shortName}`}>
-          <span class="ring"><img src="/headshot.jpg" alt={`Portrait of ${site.name}`} width="128" height="128" /><span class="online" aria-hidden="true"></span></span>
+          <span class="ring"><img src="/portrait.jpg" alt={`Portrait of ${site.name}`} width="128" height="128" /><span class="online" aria-hidden="true"></span></span>
           <span class="tag-card">
             <strong>Hi, I’m Yogendra</strong>
             <span class="mono">Wilmington, DE · open to talk</span>
@@ -322,7 +322,7 @@ const icons: Record<string, string> = {
     <!-- ── About strip ────────────────────────────────────── -->
     <section class="sec about-strip" id="about">
       <div class="container about-inner">
-        <img src="/headshot.jpg" alt={`Portrait of ${site.name}`} width="132" height="132" />
+        <img src="/portrait.jpg" alt={`Portrait of ${site.name}`} width="132" height="132" />
         <div>
           <p class="about-quote">“{about.bio[0]}”</p>
           <p class="about-by mono">{site.name} · {about.facts.find((f) => f.label === 'Role')?.value ?? site.role}</p>
